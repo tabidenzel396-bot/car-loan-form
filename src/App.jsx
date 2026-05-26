@@ -717,6 +717,30 @@ export default function App() {
   const updateFormData = (field, value) => {
     setFormData({ ...formData, [field]: value })
   }
+  const handleSubmit = async () => {
+  setIsLoading(true);
+  
+  try {
+    const res = await fetch('/api/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData)
+    });
+
+    const data = await res.json();
+    
+    if (data.success) {
+      alert('Application submitted successfully!');
+    } else {
+      alert('Something went wrong. Please try again.');
+    }
+  } catch (error) {
+    console.error('Submit error:', error);
+    alert('Network error. Please try again.');
+  }
+  
+  setIsLoading(false);
+};
 
   return (
     <div className="bg-white">
