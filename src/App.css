@@ -1,0 +1,26 @@
+/* Phone Number Input Styling */
+.PhoneInputInput {
+  @apply w-full px-4 py-3 border-2 border-gray-300 rounded-3xl focus:outline-none focus:border-blue-500;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.PhoneInputCountry {
+  @apply p-2;
+}
+
+.PhoneInputCountryIcon {
+  margin-right: 0.5rem;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-all;
+}
+
+/* Custom scrollbar for form content */
+@supports (scrollbar-gutter: stable) {
+  .overflow-y-auto {
+    scrollbar-gutter: stable;
+  }
+}
