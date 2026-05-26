@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronLeft, Clock, Check } from 'lucide-react'
 import PhoneNumberInput from 'react-phone-number-input'
 import 'react-phone-number-input/style.css'
+import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 
 // Step 1: Landing Page
@@ -848,6 +849,7 @@ export default function App() {
           />
         </div>
       )}
+      <Analytics />
     </div>
   )
 }
